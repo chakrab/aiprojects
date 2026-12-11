@@ -1,2 +1,2 @@
-# ai_projects
+# aiprojects
 Larger projects on AI
